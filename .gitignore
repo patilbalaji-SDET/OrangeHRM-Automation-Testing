@@ -1,0 +1,26 @@
+.env
+
+# Maven generated files
+target/
+
+# TestNG generated reports
+test-output/
+
+# Logs
+*.log
+
+# Eclipse workspace metadata
+.metadata/
+
+# IntelliJ
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+Projects/
+
